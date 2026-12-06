@@ -30,9 +30,9 @@ Este repositorio incluye todos los materiales necesarios para reproducir los res
 
 | Archivo  | Descripción
 | ------------- | -------------
-| OntoCovidGroup_V1.0.0.owl  |  This file contains the developed ontology to represent and analyze information about groups of people infected with Covid-19. This ontology can be opened with the tool Protégé. In Protégé is possible to see the components of the ontology (classes, properties, restrictions and instances) that were explained in the paper. In addition, this version of the ontology was populated with the examples used to evaluate it. Specifically the examples depicted in Figs 3, 4, 5 and 6. |
-| Covid-Data.xlsx	  |This files contains data about 5000 patients, a sample of the real data stored in the public dataset https://www.kaggle.com/datasets/meirnizri/covid19-dataset). This data was used to populate the version of the ontology presented in the file OntoCovidGroup_real_data.owl |
+| OntoCovidGroup_V1.0.0.owl  | Este archivo contiene la ontología desarrollada . La ontología puede ser abierta e ditada utilizando la herramienta Protégé.|
+| Covid-Data-  5000 Personas.xlsx	  |Contiene los datos de 5000 pacientes, una muestra de datos reales publicados  en el repositorio publemanete disponible https://www.kaggle.com/datasets/meirnizri/covid19-dataset). |
 
-## ✉️ Contact
-For questions about the results:
+## ✉️ Contacto
+Para consultas sobre la investigación:
 nsilega@gmail.com
