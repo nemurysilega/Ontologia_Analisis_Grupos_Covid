@@ -1,0 +1,1225 @@
+Prefix(:=<http://www.semanticweb.org/ontologies/2020/4/untitled-ontology-58#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+
+Ontology(<http://www.semanticweb.org/ontologies/2020/4/untitled-ontology-58>
+
+Declaration(Class(:Adulto))
+Declaration(Class(:Analisis_De_Similitud))
+Declaration(Class(:Bebe))
+Declaration(Class(:Cadena_De_Contagio))
+Declaration(Class(:Cadena_De_Contagio_Asintomatica))
+Declaration(Class(:Cadena_De_Contagio_Grande))
+Declaration(Class(:Cadena_De_Contagio_Internacional))
+Declaration(Class(:Cadena_De_Contagio_Letal))
+Declaration(Class(:Cadena_De_Contagio_Letal_Unisex))
+Declaration(Class(:Cadena_De_Contagio_MultiCiudad))
+Declaration(Class(:Cadena_De_Contagio_Pediatrica))
+Declaration(Class(:Cadena_De_Contagio_Preocupante))
+Declaration(Class(:Cadena_De_Contagio_Sana))
+Declaration(Class(:Cadena_De_Contagio_Unisex))
+Declaration(Class(:Comorbilidad))
+Declaration(Class(:Distrito))
+Declaration(Class(:Enfermedad))
+Declaration(Class(:Enfermero))
+Declaration(Class(:Genero))
+Declaration(Class(:Grupo))
+Declaration(Class(:Grupo_Natural))
+Declaration(Class(:Grupo_Temporal))
+Declaration(Class(:Hombre))
+Declaration(Class(:Hombre_Fallecido))
+Declaration(Class(:Medico))
+Declaration(Class(:Mujer))
+Declaration(Class(:Mujer_Embarazada))
+Declaration(Class(:Mujer_Fallecida))
+Declaration(Class(:Neonato_A_Termino))
+Declaration(Class(:Neonato_Pretermino))
+Declaration(Class(:Nino))
+Declaration(Class(:Nino_Fallecido))
+Declaration(Class(:Nino_Pequeno))
+Declaration(Class(:Paciente_Activo))
+Declaration(Class(:Paciente_Asintomatico))
+Declaration(Class(:Paciente_Critico))
+Declaration(Class(:Paciente_En_Casa))
+Declaration(Class(:Paciente_En_Cuidado_Regular))
+Declaration(Class(:Paciente_En_Cuidados_Intensivos))
+Declaration(Class(:Paciente_Estable))
+Declaration(Class(:Paciente_Grave))
+Declaration(Class(:Paciente_Hospitalizado))
+Declaration(Class(:Paciente_Intubado))
+Declaration(Class(:Paciente_Sintomatico))
+Declaration(Class(:Pais))
+Declaration(Class(:Persona))
+Declaration(Class(:Persona_Fallecida))
+Declaration(Class(:Persona_Infectada))
+Declaration(Class(:Persona_Recuperada))
+Declaration(Class(:Practicante_Medico))
+Declaration(Class(:Provincia))
+Declaration(Class(:Reaccion_Adversa))
+Declaration(Class(:Recien_Nacido))
+Declaration(Class(:Recien_Nacido_Enfermo))
+Declaration(Class(:Rol))
+Declaration(Class(:Rol_De_Dentista))
+Declaration(Class(:Rol_De_Enfermero))
+Declaration(Class(:Rol_De_Medico))
+Declaration(Class(:Rol_De_Paciente))
+Declaration(Class(:Rol_Medico))
+Declaration(Class(:Rol_Ocupacional))
+Declaration(Class(:Rol_Social))
+Declaration(Class(:Secuela))
+Declaration(Class(:Sintoma))
+Declaration(Class(:Tratamiento))
+Declaration(Class(:Unidad_De_Cuidados_Intensivos))
+Declaration(Class(:Unidad_De_Primer_Nivel))
+Declaration(Class(:Unidad_De_Segundo_Nivel))
+Declaration(Class(:Unidad_De_Tercer_Nivel))
+Declaration(Class(:Unidad_Medica))
+Declaration(Class(:Vacuna))
+Declaration(Class(:Virus))
+Declaration(ObjectProperty(:Es_Analisis_De_Similitud_De))
+Declaration(ObjectProperty(:Es_Analizado_Por))
+Declaration(ObjectProperty(:Es_Cadena_De))
+Declaration(ObjectProperty(:Es_Comorbilidad_De))
+Declaration(ObjectProperty(:Es_Comorbilidad_De_Grupo))
+Declaration(ObjectProperty(:Es_Distrito_De))
+Declaration(ObjectProperty(:Es_Enfermedad_De))
+Declaration(ObjectProperty(:Es_Genero_De))
+Declaration(ObjectProperty(:Es_Grupo_De))
+Declaration(ObjectProperty(:Es_Pais_De))
+Declaration(ObjectProperty(:Es_Primer_Caso_De))
+Declaration(ObjectProperty(:Es_Reaccion_Adversa_De))
+Declaration(ObjectProperty(:Es_Reaccion_Adversa_De_Grupo))
+Declaration(ObjectProperty(:Es_Rol_De))
+Declaration(ObjectProperty(:Es_Secuela_De))
+Declaration(ObjectProperty(:Es_Secuela_De_Grupo))
+Declaration(ObjectProperty(:Es_Sintoma_De))
+Declaration(ObjectProperty(:Es_Sintoma_De_Grupo))
+Declaration(ObjectProperty(:Es_Ultimo_Caso_De))
+Declaration(ObjectProperty(:Es_Vacuna_De))
+Declaration(ObjectProperty(:Es_Vacuna_De_Grupo))
+Declaration(ObjectProperty(:Esta_Infectado_Con))
+Declaration(ObjectProperty(:Esta_Vacunado_Con))
+Declaration(ObjectProperty(:Fue_Infectado_Directamente_Por))
+Declaration(ObjectProperty(:Fue_Infectado_Por))
+Declaration(ObjectProperty(:Fue_Ingresado_En))
+Declaration(ObjectProperty(:Fue_Tratamiento_De))
+Declaration(ObjectProperty(:Infecto_A))
+Declaration(ObjectProperty(:Infecto_Directamente_A))
+Declaration(ObjectProperty(:Ingresado_En_Hospital))
+Declaration(ObjectProperty(:Miembros_Estan_Vacunados_Con))
+Declaration(ObjectProperty(:Miembros_Tienen_Comorbilidad))
+Declaration(ObjectProperty(:Miembros_Tienen_Reaccion_Adversa))
+Declaration(ObjectProperty(:Miembros_Tienen_Secuela))
+Declaration(ObjectProperty(:Miembros_Tienen_Sintoma))
+Declaration(ObjectProperty(:Pertenece_A_Cadena))
+Declaration(ObjectProperty(:Pertenece_A_Grupo))
+Declaration(ObjectProperty(:Pertenece_A_Provincia))
+Declaration(ObjectProperty(:Tiene_Comorbilidad))
+Declaration(ObjectProperty(:Tiene_Distrito))
+Declaration(ObjectProperty(:Tiene_Enfermedad))
+Declaration(ObjectProperty(:Tiene_Genero))
+Declaration(ObjectProperty(:Tiene_Primer_Caso))
+Declaration(ObjectProperty(:Tiene_Reaccion_Adversa))
+Declaration(ObjectProperty(:Tiene_Rol))
+Declaration(ObjectProperty(:Tiene_Secuela))
+Declaration(ObjectProperty(:Tiene_Sintoma))
+Declaration(ObjectProperty(:Tiene_Ultimo_Caso))
+Declaration(ObjectProperty(:Tuvo_Tratamiento))
+Declaration(ObjectProperty(:Virus_Infecto_A))
+Declaration(ObjectProperty(:Vive_En_Distrito))
+Declaration(ObjectProperty(:Vive_En_Pais))
+Declaration(DataProperty(:Tiene_Fecha_De_Fin))
+Declaration(DataProperty(:Tiene_Fecha_De_Infeccion))
+Declaration(DataProperty(:Tiene_Fecha_De_Inicio))
+Declaration(DataProperty(:Tiene_Fecha_De_Nacimiento))
+Declaration(DataProperty(:Tiene_Nombre))
+Declaration(DataProperty(:Tiene_Razon_De_Similitud))
+Declaration(NamedIndividual(:Alcohol))
+Declaration(NamedIndividual(:Anemia))
+Declaration(NamedIndividual(:Asma))
+Declaration(NamedIndividual(:Cadena_1))
+Declaration(NamedIndividual(:Cadena_2))
+Declaration(NamedIndividual(:Cadena_3))
+Declaration(NamedIndividual(:Cancer))
+Declaration(NamedIndividual(:Cansancio))
+Declaration(NamedIndividual(:Centro_Habana))
+Declaration(NamedIndividual(:Clientes_Del_Mercado_De_Pescado))
+Declaration(NamedIndividual(:Desnutricion))
+Declaration(NamedIndividual(:Diabetes))
+Declaration(NamedIndividual(:Dolor_De_Cabeza))
+Declaration(NamedIndividual(:Dolor_De_Garganta))
+Declaration(NamedIndividual(:Dolor_En_Sitio_De_Inyeccion))
+Declaration(NamedIndividual(:Enfermedad_Cardiaca))
+Declaration(NamedIndividual(:Enfermedad_Pulmonar_Cronica))
+Declaration(NamedIndividual(:Enfermedad_Pulmonar_Obstructiva_Cronica))
+Declaration(NamedIndividual(:Enfermedad_Renal))
+Declaration(NamedIndividual(:Femenino))
+Declaration(NamedIndividual(:G1))
+Declaration(NamedIndividual(:G10))
+Declaration(NamedIndividual(:G2))
+Declaration(NamedIndividual(:G3))
+Declaration(NamedIndividual(:G4))
+Declaration(NamedIndividual(:G5))
+Declaration(NamedIndividual(:G6))
+Declaration(NamedIndividual(:G7))
+Declaration(NamedIndividual(:G8))
+Declaration(NamedIndividual(:G9))
+Declaration(NamedIndividual(:Grupo_De_Hombres_Fallecidos))
+Declaration(NamedIndividual(:Grupo_De_Mujeres_Fallecidas))
+Declaration(NamedIndividual(:Grupo_De_Ninos_Fallecidos))
+Declaration(NamedIndividual(:Grupo_De_Pacientes_En_Casa))
+Declaration(NamedIndividual(:Grupo_De_Pacientes_En_Cuidado_Regular))
+Declaration(NamedIndividual(:Grupo_De_Pacientes_Fallecidos))
+Declaration(NamedIndividual(:Grupo_De_Pacientes_Intubados))
+Declaration(NamedIndividual(:Hipertension))
+Declaration(NamedIndividual(:Inmunosuprimido))
+Declaration(NamedIndividual(:Intubado))
+Declaration(NamedIndividual(:Malaga))
+Declaration(NamedIndividual(:Masculino))
+Declaration(NamedIndividual(:Moderna))
+Declaration(NamedIndividual(:Neumonia))
+Declaration(NamedIndividual(:Obesidad))
+Declaration(NamedIndividual(:Pacientes_En_Cuidados_Intensivos))
+Declaration(NamedIndividual(:Participante_De_Partido_De_Futbol))
+Declaration(NamedIndividual(:Patient_1))
+Declaration(NamedIndividual(:Patient_10))
+Declaration(NamedIndividual(:Patient_11))
+Declaration(NamedIndividual(:Patient_12))
+Declaration(NamedIndividual(:Patient_3))
+Declaration(NamedIndividual(:Patient_7))
+Declaration(NamedIndividual(:Patient_9))
+Declaration(NamedIndividual(:Pneumonia))
+Declaration(NamedIndividual(:Presion_Arterial_Alta))
+Declaration(NamedIndividual(:Problema_De_Concentracion))
+Declaration(NamedIndividual(:R1))
+Declaration(NamedIndividual(:R10))
+Declaration(NamedIndividual(:R2))
+Declaration(NamedIndividual(:R3))
+Declaration(NamedIndividual(:R4))
+Declaration(NamedIndividual(:R5))
+Declaration(NamedIndividual(:R6))
+Declaration(NamedIndividual(:R7))
+Declaration(NamedIndividual(:R8))
+Declaration(NamedIndividual(:R9))
+Declaration(NamedIndividual(:S1))
+Declaration(NamedIndividual(:S10))
+Declaration(NamedIndividual(:S2))
+Declaration(NamedIndividual(:S3))
+Declaration(NamedIndividual(:S4))
+Declaration(NamedIndividual(:S5))
+Declaration(NamedIndividual(:S6))
+Declaration(NamedIndividual(:S7))
+Declaration(NamedIndividual(:S8))
+Declaration(NamedIndividual(:S9))
+Declaration(NamedIndividual(:Se1))
+Declaration(NamedIndividual(:Se10))
+Declaration(NamedIndividual(:Se2))
+Declaration(NamedIndividual(:Se3))
+Declaration(NamedIndividual(:Se4))
+Declaration(NamedIndividual(:Se5))
+Declaration(NamedIndividual(:Se6))
+Declaration(NamedIndividual(:Se7))
+Declaration(NamedIndividual(:Se8))
+Declaration(NamedIndividual(:Se9))
+Declaration(NamedIndividual(:Sinovac))
+Declaration(NamedIndividual(:Tabaco))
+Declaration(NamedIndividual(:Tos))
+Declaration(NamedIndividual(:V1))
+Declaration(NamedIndividual(:V10))
+Declaration(NamedIndividual(:V2))
+Declaration(NamedIndividual(:V3))
+Declaration(NamedIndividual(:V4))
+Declaration(NamedIndividual(:V5))
+Declaration(NamedIndividual(:V6))
+Declaration(NamedIndividual(:V7))
+Declaration(NamedIndividual(:V8))
+Declaration(NamedIndividual(:V9))
+Declaration(NamedIndividual(:VIH))
+Declaration(NamedIndividual(<http://www.semanticweb.org/ontologies/2020/4/untitled-ontology-58#Similitud_G7&G8_ReaccionAdversa>))
+Declaration(NamedIndividual(<http://www.semanticweb.org/ontologies/2020/4/untitled-ontology-58#Similitud_G7&G8_VacunadoCon>))
+Declaration(AnnotationProperty(<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled>))
+
+############################
+#   Object Properties
+############################
+
+# Object Property: :Es_Cadena_De (:Es_Cadena_De)
+
+InverseObjectProperties(:Es_Cadena_De :Pertenece_A_Cadena)
+ObjectPropertyDomain(:Es_Cadena_De :Cadena_De_Contagio)
+ObjectPropertyRange(:Es_Cadena_De :Persona)
+
+# Object Property: :Es_Comorbilidad_De (:Es_Comorbilidad_De)
+
+SubObjectPropertyOf(:Es_Comorbilidad_De owl:topObjectProperty)
+InverseObjectProperties(:Es_Comorbilidad_De :Tiene_Comorbilidad)
+
+# Object Property: :Es_Comorbilidad_De_Grupo (:Es_Comorbilidad_De_Grupo)
+
+InverseObjectProperties(:Es_Comorbilidad_De_Grupo :Miembros_Tienen_Comorbilidad)
+
+# Object Property: :Es_Distrito_De (:Es_Distrito_De)
+
+InverseObjectProperties(:Es_Distrito_De :Vive_En_Distrito)
+ObjectPropertyDomain(:Es_Distrito_De :Distrito)
+ObjectPropertyRange(:Es_Distrito_De :Persona)
+
+# Object Property: :Es_Enfermedad_De (:Es_Enfermedad_De)
+
+InverseObjectProperties(:Es_Enfermedad_De :Tiene_Enfermedad)
+ObjectPropertyDomain(:Es_Enfermedad_De :Enfermedad)
+ObjectPropertyRange(:Es_Enfermedad_De :Persona)
+
+# Object Property: :Es_Genero_De (:Es_Genero_De)
+
+InverseObjectProperties(:Es_Genero_De :Tiene_Genero)
+ObjectPropertyDomain(:Es_Genero_De :Genero)
+ObjectPropertyRange(:Es_Genero_De :Persona)
+
+# Object Property: :Es_Grupo_De (:Es_Grupo_De)
+
+InverseObjectProperties(:Es_Grupo_De :Pertenece_A_Grupo)
+
+# Object Property: :Es_Pais_De (:Es_Pais_De)
+
+InverseObjectProperties(:Es_Pais_De :Vive_En_Pais)
+ObjectPropertyDomain(:Es_Pais_De :Pais)
+ObjectPropertyRange(:Es_Pais_De :Persona)
+
+# Object Property: :Es_Primer_Caso_De (:Es_Primer_Caso_De)
+
+InverseObjectProperties(:Es_Primer_Caso_De :Tiene_Primer_Caso)
+ObjectPropertyDomain(:Es_Primer_Caso_De :Persona)
+ObjectPropertyRange(:Es_Primer_Caso_De :Cadena_De_Contagio)
+
+# Object Property: :Es_Reaccion_Adversa_De (:Es_Reaccion_Adversa_De)
+
+InverseObjectProperties(:Es_Reaccion_Adversa_De :Tiene_Reaccion_Adversa)
+
+# Object Property: :Es_Reaccion_Adversa_De_Grupo (:Es_Reaccion_Adversa_De_Grupo)
+
+InverseObjectProperties(:Es_Reaccion_Adversa_De_Grupo :Miembros_Tienen_Reaccion_Adversa)
+
+# Object Property: :Es_Rol_De (:Es_Rol_De)
+
+InverseObjectProperties(:Es_Rol_De :Tiene_Rol)
+ObjectPropertyDomain(:Es_Rol_De :Rol)
+ObjectPropertyRange(:Es_Rol_De :Persona)
+
+# Object Property: :Es_Secuela_De (:Es_Secuela_De)
+
+InverseObjectProperties(:Es_Secuela_De :Tiene_Secuela)
+
+# Object Property: :Es_Secuela_De_Grupo (:Es_Secuela_De_Grupo)
+
+InverseObjectProperties(:Es_Secuela_De_Grupo :Miembros_Tienen_Secuela)
+
+# Object Property: :Es_Sintoma_De (:Es_Sintoma_De)
+
+InverseObjectProperties(:Es_Sintoma_De :Tiene_Sintoma)
+ObjectPropertyDomain(:Es_Sintoma_De :Sintoma)
+
+# Object Property: :Es_Sintoma_De_Grupo (:Es_Sintoma_De_Grupo)
+
+InverseObjectProperties(:Es_Sintoma_De_Grupo :Miembros_Tienen_Sintoma)
+
+# Object Property: :Es_Ultimo_Caso_De (:Es_Ultimo_Caso_De)
+
+InverseObjectProperties(:Es_Ultimo_Caso_De :Tiene_Ultimo_Caso)
+ObjectPropertyDomain(:Es_Ultimo_Caso_De :Persona)
+ObjectPropertyRange(:Es_Ultimo_Caso_De :Cadena_De_Contagio)
+
+# Object Property: :Es_Vacuna_De (:Es_Vacuna_De)
+
+InverseObjectProperties(:Es_Vacuna_De :Esta_Vacunado_Con)
+
+# Object Property: :Es_Vacuna_De_Grupo (:Es_Vacuna_De_Grupo)
+
+InverseObjectProperties(:Es_Vacuna_De_Grupo :Miembros_Estan_Vacunados_Con)
+
+# Object Property: :Esta_Infectado_Con (:Esta_Infectado_Con)
+
+InverseObjectProperties(:Esta_Infectado_Con :Virus_Infecto_A)
+ObjectPropertyDomain(:Esta_Infectado_Con :Persona)
+ObjectPropertyRange(:Esta_Infectado_Con :Virus)
+
+# Object Property: :Fue_Infectado_Directamente_Por (:Fue_Infectado_Directamente_Por)
+
+SubObjectPropertyOf(:Fue_Infectado_Directamente_Por :Fue_Infectado_Por)
+InverseObjectProperties(:Fue_Infectado_Directamente_Por :Infecto_Directamente_A)
+ObjectPropertyDomain(:Fue_Infectado_Directamente_Por :Persona)
+ObjectPropertyRange(:Fue_Infectado_Directamente_Por :Persona)
+
+# Object Property: :Fue_Infectado_Por (:Fue_Infectado_Por)
+
+InverseObjectProperties(:Fue_Infectado_Por :Infecto_A)
+ObjectPropertyDomain(:Fue_Infectado_Por :Persona)
+ObjectPropertyRange(:Fue_Infectado_Por :Persona)
+
+# Object Property: :Fue_Ingresado_En (:Fue_Ingresado_En)
+
+InverseObjectProperties(:Fue_Ingresado_En :Ingresado_En_Hospital)
+ObjectPropertyDomain(:Fue_Ingresado_En :Unidad_Medica)
+ObjectPropertyRange(:Fue_Ingresado_En :Persona)
+
+# Object Property: :Fue_Tratamiento_De (:Fue_Tratamiento_De)
+
+InverseObjectProperties(:Fue_Tratamiento_De :Tuvo_Tratamiento)
+
+# Object Property: :Infecto_A (:Infecto_A)
+
+TransitiveObjectProperty(:Infecto_A)
+ObjectPropertyDomain(:Infecto_A :Persona)
+ObjectPropertyRange(:Infecto_A :Persona)
+
+# Object Property: :Infecto_Directamente_A (:Infecto_Directamente_A)
+
+SubObjectPropertyOf(:Infecto_Directamente_A :Infecto_A)
+ObjectPropertyDomain(:Infecto_Directamente_A :Persona)
+ObjectPropertyRange(:Infecto_Directamente_A :Persona)
+
+# Object Property: :Ingresado_En_Hospital (:Ingresado_En_Hospital)
+
+SubObjectPropertyOf(:Ingresado_En_Hospital owl:topObjectProperty)
+ObjectPropertyDomain(:Ingresado_En_Hospital :Persona)
+ObjectPropertyRange(:Ingresado_En_Hospital :Unidad_Medica)
+
+# Object Property: :Pertenece_A_Cadena (:Pertenece_A_Cadena)
+
+ObjectPropertyDomain(:Pertenece_A_Cadena :Persona)
+ObjectPropertyRange(:Pertenece_A_Cadena :Cadena_De_Contagio)
+
+# Object Property: :Pertenece_A_Provincia (:Pertenece_A_Provincia)
+
+InverseObjectProperties(:Pertenece_A_Provincia :Tiene_Distrito)
+ObjectPropertyDomain(:Pertenece_A_Provincia :Distrito)
+ObjectPropertyRange(:Pertenece_A_Provincia :Provincia)
+
+# Object Property: :Tiene_Comorbilidad (:Tiene_Comorbilidad)
+
+SubObjectPropertyOf(:Tiene_Comorbilidad owl:topObjectProperty)
+
+# Object Property: :Tiene_Distrito (:Tiene_Distrito)
+
+ObjectPropertyDomain(:Tiene_Distrito :Provincia)
+ObjectPropertyRange(:Tiene_Distrito :Distrito)
+
+# Object Property: :Tiene_Enfermedad (:Tiene_Enfermedad)
+
+ObjectPropertyDomain(:Tiene_Enfermedad :Persona)
+ObjectPropertyRange(:Tiene_Enfermedad :Enfermedad)
+
+# Object Property: :Tiene_Genero (:Tiene_Genero)
+
+FunctionalObjectProperty(:Tiene_Genero)
+ObjectPropertyDomain(:Tiene_Genero :Persona)
+ObjectPropertyRange(:Tiene_Genero :Genero)
+
+# Object Property: :Tiene_Primer_Caso (:Tiene_Primer_Caso)
+
+ObjectPropertyDomain(:Tiene_Primer_Caso :Cadena_De_Contagio)
+ObjectPropertyRange(:Tiene_Primer_Caso :Persona)
+
+# Object Property: :Tiene_Rol (:Tiene_Rol)
+
+ObjectPropertyDomain(:Tiene_Rol :Persona)
+ObjectPropertyRange(:Tiene_Rol :Rol)
+
+# Object Property: :Tiene_Sintoma (:Tiene_Sintoma)
+
+ObjectPropertyRange(:Tiene_Sintoma :Sintoma)
+
+# Object Property: :Tiene_Ultimo_Caso (:Tiene_Ultimo_Caso)
+
+ObjectPropertyDomain(:Tiene_Ultimo_Caso :Cadena_De_Contagio)
+ObjectPropertyRange(:Tiene_Ultimo_Caso :Persona)
+
+# Object Property: :Virus_Infecto_A (:Virus_Infecto_A)
+
+ObjectPropertyDomain(:Virus_Infecto_A :Virus)
+ObjectPropertyRange(:Virus_Infecto_A :Persona)
+
+# Object Property: :Vive_En_Distrito (:Vive_En_Distrito)
+
+ObjectPropertyDomain(:Vive_En_Distrito :Persona)
+ObjectPropertyRange(:Vive_En_Distrito :Distrito)
+
+# Object Property: :Vive_En_Pais (:Vive_En_Pais)
+
+SubObjectPropertyOf(:Vive_En_Pais owl:topObjectProperty)
+ObjectPropertyDomain(:Vive_En_Pais :Persona)
+ObjectPropertyRange(:Vive_En_Pais :Pais)
+
+
+############################
+#   Data Properties
+############################
+
+# Data Property: :Tiene_Fecha_De_Fin (:Tiene_Fecha_De_Fin)
+
+DataPropertyDomain(:Tiene_Fecha_De_Fin :Cadena_De_Contagio)
+DataPropertyRange(:Tiene_Fecha_De_Fin xsd:dateTime)
+
+# Data Property: :Tiene_Fecha_De_Infeccion (:Tiene_Fecha_De_Infeccion)
+
+DataPropertyDomain(:Tiene_Fecha_De_Infeccion :Persona)
+DataPropertyRange(:Tiene_Fecha_De_Infeccion xsd:dateTime)
+
+# Data Property: :Tiene_Fecha_De_Inicio (:Tiene_Fecha_De_Inicio)
+
+DataPropertyDomain(:Tiene_Fecha_De_Inicio :Cadena_De_Contagio)
+DataPropertyRange(:Tiene_Fecha_De_Inicio xsd:dateTime)
+
+# Data Property: :Tiene_Fecha_De_Nacimiento (:Tiene_Fecha_De_Nacimiento)
+
+DataPropertyDomain(:Tiene_Fecha_De_Nacimiento :Persona)
+DataPropertyRange(:Tiene_Fecha_De_Nacimiento xsd:dateTime)
+
+# Data Property: :Tiene_Nombre (:Tiene_Nombre)
+
+DataPropertyDomain(:Tiene_Nombre :Persona)
+DataPropertyRange(:Tiene_Nombre xsd:string)
+
+
+
+############################
+#   Classes
+############################
+
+# Class: :Adulto (:Adulto)
+
+SubClassOf(:Adulto :Persona)
+DisjointUnion(:Adulto :Hombre :Mujer)
+
+# Class: :Bebe (:Bebe)
+
+SubClassOf(:Bebe :Nino)
+
+# Class: :Cadena_De_Contagio (:Cadena_De_Contagio)
+
+SubClassOf(:Cadena_De_Contagio :Grupo_Natural)
+
+# Class: :Cadena_De_Contagio_Asintomatica (:Cadena_De_Contagio_Asintomatica)
+
+EquivalentClasses(:Cadena_De_Contagio_Asintomatica ObjectIntersectionOf(:Cadena_De_Contagio ObjectAllValuesFrom(:Es_Cadena_De :Paciente_Asintomatico)))
+SubClassOf(:Cadena_De_Contagio_Asintomatica :Cadena_De_Contagio)
+
+# Class: :Cadena_De_Contagio_Grande (:Cadena_De_Contagio_Grande)
+
+EquivalentClasses(:Cadena_De_Contagio_Grande ObjectIntersectionOf(:Cadena_De_Contagio ObjectMinCardinality(5 :Es_Cadena_De :Persona)))
+SubClassOf(:Cadena_De_Contagio_Grande :Cadena_De_Contagio)
+
+# Class: :Cadena_De_Contagio_Internacional (:Cadena_De_Contagio_Internacional)
+
+SubClassOf(:Cadena_De_Contagio_Internacional :Cadena_De_Contagio_MultiCiudad)
+
+# Class: :Cadena_De_Contagio_Letal (:Cadena_De_Contagio_Letal)
+
+EquivalentClasses(:Cadena_De_Contagio_Letal ObjectIntersectionOf(:Cadena_De_Contagio ObjectSomeValuesFrom(:Es_Cadena_De :Persona_Fallecida)))
+SubClassOf(:Cadena_De_Contagio_Letal :Cadena_De_Contagio)
+
+# Class: :Cadena_De_Contagio_Letal_Unisex (:Cadena_De_Contagio_Letal_Unisex)
+
+SubClassOf(:Cadena_De_Contagio_Letal_Unisex :Cadena_De_Contagio_Letal)
+
+# Class: :Cadena_De_Contagio_MultiCiudad (:Cadena_De_Contagio_MultiCiudad)
+
+SubClassOf(:Cadena_De_Contagio_MultiCiudad :Cadena_De_Contagio)
+
+# Class: :Cadena_De_Contagio_Pediatrica (:Cadena_De_Contagio_Pediatrica)
+
+EquivalentClasses(:Cadena_De_Contagio_Pediatrica ObjectIntersectionOf(:Cadena_De_Contagio ObjectSomeValuesFrom(:Es_Cadena_De :Nino)))
+SubClassOf(:Cadena_De_Contagio_Pediatrica :Cadena_De_Contagio)
+
+# Class: :Cadena_De_Contagio_Preocupante (:Cadena_De_Contagio_Preocupante)
+
+SubClassOf(:Cadena_De_Contagio_Preocupante :Cadena_De_Contagio)
+
+# Class: :Cadena_De_Contagio_Sana (:Cadena_De_Contagio_Sana)
+
+EquivalentClasses(:Cadena_De_Contagio_Sana ObjectIntersectionOf(:Cadena_De_Contagio ObjectAllValuesFrom(:Es_Cadena_De :Persona_Recuperada)))
+SubClassOf(:Cadena_De_Contagio_Sana :Cadena_De_Contagio)
+
+# Class: :Cadena_De_Contagio_Unisex (:Cadena_De_Contagio_Unisex)
+
+EquivalentClasses(:Cadena_De_Contagio_Unisex ObjectIntersectionOf(:Cadena_De_Contagio ObjectUnionOf(ObjectAllValuesFrom(:Es_Cadena_De ObjectHasValue(:Tiene_Genero :Femenino)) ObjectAllValuesFrom(:Es_Cadena_De ObjectHasValue(:Tiene_Genero :Masculino)))))
+SubClassOf(:Cadena_De_Contagio_Unisex :Cadena_De_Contagio)
+
+# Class: :Distrito (:Distrito)
+
+
+# Class: :Enfermedad (:Enfermedad)
+
+
+# Class: :Enfermero (:Enfermero)
+
+SubClassOf(:Enfermero :Practicante_Medico)
+
+# Class: :Genero (:Genero)
+
+EquivalentClasses(:Genero ObjectOneOf(:Femenino :Masculino))
+
+# Class: :Grupo_Natural (:Grupo_Natural)
+
+SubClassOf(:Grupo_Natural :Grupo)
+
+# Class: :Grupo_Temporal (:Grupo_Temporal)
+
+SubClassOf(:Grupo_Temporal :Grupo)
+
+# Class: :Hombre (:Hombre)
+
+SubClassOf(:Hombre :Adulto)
+DisjointClasses(:Hombre :Mujer)
+
+# Class: :Hombre_Fallecido (:Hombre_Fallecido)
+
+EquivalentClasses(:Hombre_Fallecido ObjectIntersectionOf(:Hombre :Persona_Fallecida))
+SubClassOf(:Hombre_Fallecido :Persona)
+SubClassOf(:Hombre_Fallecido ObjectHasValue(:Pertenece_A_Grupo :Grupo_De_Hombres_Fallecidos))
+
+# Class: :Medico (:Medico)
+
+SubClassOf(:Medico :Practicante_Medico)
+
+# Class: :Mujer (:Mujer)
+
+SubClassOf(:Mujer :Adulto)
+
+# Class: :Mujer_Embarazada (:Mujer_Embarazada)
+
+SubClassOf(:Mujer_Embarazada :Mujer)
+
+# Class: :Mujer_Fallecida (:Mujer_Fallecida)
+
+EquivalentClasses(:Mujer_Fallecida ObjectIntersectionOf(:Mujer :Persona_Fallecida))
+SubClassOf(:Mujer_Fallecida :Persona)
+SubClassOf(:Mujer_Fallecida ObjectHasValue(:Pertenece_A_Grupo :Grupo_De_Mujeres_Fallecidas))
+
+# Class: :Neonato_A_Termino (:Neonato_A_Termino)
+
+SubClassOf(:Neonato_A_Termino :Recien_Nacido)
+
+# Class: :Neonato_Pretermino (:Neonato_Pretermino)
+
+SubClassOf(:Neonato_Pretermino :Recien_Nacido)
+
+# Class: :Nino (:Nino)
+
+SubClassOf(:Nino :Persona)
+
+# Class: :Nino_Fallecido (:Nino_Fallecido)
+
+EquivalentClasses(:Nino_Fallecido ObjectIntersectionOf(:Nino :Persona_Fallecida))
+SubClassOf(:Nino_Fallecido :Nino)
+SubClassOf(:Nino_Fallecido ObjectHasValue(:Pertenece_A_Grupo :Grupo_De_Ninos_Fallecidos))
+
+# Class: :Nino_Pequeno (:Nino_Pequeno)
+
+SubClassOf(:Nino_Pequeno :Nino)
+
+# Class: :Paciente_Activo (:Paciente_Activo)
+
+SubClassOf(:Paciente_Activo :Persona_Infectada)
+SubClassOf(:Paciente_Activo ObjectUnionOf(:Paciente_Estable :Paciente_Grave))
+
+# Class: :Paciente_Asintomatico (:Paciente_Asintomatico)
+
+EquivalentClasses(:Paciente_Asintomatico ObjectIntersectionOf(:Persona_Infectada ObjectExactCardinality(0 :Tiene_Sintoma :Sintoma)))
+SubClassOf(:Paciente_Asintomatico :Persona_Infectada)
+DisjointClasses(:Paciente_Asintomatico :Paciente_Sintomatico)
+
+# Class: :Paciente_Critico (:Paciente_Critico)
+
+SubClassOf(:Paciente_Critico :Paciente_Grave)
+
+# Class: :Paciente_En_Casa (:Paciente_En_Casa)
+
+SubClassOf(:Paciente_En_Casa :Persona_Infectada)
+SubClassOf(:Paciente_En_Casa ObjectHasValue(:Pertenece_A_Grupo :Grupo_De_Pacientes_En_Casa))
+
+# Class: :Paciente_En_Cuidado_Regular (:Paciente_En_Cuidado_Regular)
+
+SubClassOf(:Paciente_En_Cuidado_Regular :Persona_Infectada)
+SubClassOf(:Paciente_En_Cuidado_Regular ObjectHasValue(:Pertenece_A_Grupo :Grupo_De_Pacientes_En_Cuidado_Regular))
+
+# Class: :Paciente_En_Cuidados_Intensivos (:Paciente_En_Cuidados_Intensivos)
+
+SubClassOf(:Paciente_En_Cuidados_Intensivos :Persona_Infectada)
+SubClassOf(:Paciente_En_Cuidados_Intensivos ObjectHasValue(:Pertenece_A_Grupo :Pacientes_En_Cuidados_Intensivos))
+
+# Class: :Paciente_Estable (:Paciente_Estable)
+
+SubClassOf(:Paciente_Estable :Paciente_Activo)
+
+# Class: :Paciente_Grave (:Paciente_Grave)
+
+SubClassOf(:Paciente_Grave :Paciente_Activo)
+
+# Class: :Paciente_Hospitalizado (:Paciente_Hospitalizado)
+
+SubClassOf(:Paciente_Hospitalizado :Persona_Infectada)
+
+# Class: :Paciente_Intubado (:Paciente_Intubado)
+
+EquivalentClasses(:Paciente_Intubado ObjectIntersectionOf(:Persona ObjectHasValue(:Tuvo_Tratamiento :Intubado)))
+SubClassOf(:Paciente_Intubado :Persona)
+SubClassOf(:Paciente_Intubado ObjectHasValue(:Pertenece_A_Grupo :Grupo_De_Pacientes_Intubados))
+
+# Class: :Paciente_Sintomatico (:Paciente_Sintomatico)
+
+EquivalentClasses(:Paciente_Sintomatico ObjectIntersectionOf(:Persona_Infectada ObjectSomeValuesFrom(:Tiene_Sintoma :Sintoma)))
+SubClassOf(:Paciente_Sintomatico :Persona_Infectada)
+
+# Class: :Pais (:Pais)
+
+
+# Class: :Persona (:Persona)
+
+
+# Class: :Persona_Fallecida (:Persona_Fallecida)
+
+SubClassOf(:Persona_Fallecida :Persona_Infectada)
+SubClassOf(:Persona_Fallecida ObjectHasValue(:Pertenece_A_Grupo :Grupo_De_Pacientes_Fallecidos))
+
+# Class: :Persona_Infectada (:Persona_Infectada)
+
+SubClassOf(:Persona_Infectada :Persona)
+DisjointUnion(:Persona_Infectada :Paciente_Activo :Persona_Fallecida :Persona_Recuperada)
+
+# Class: :Persona_Recuperada (:Persona_Recuperada)
+
+SubClassOf(:Persona_Recuperada :Persona_Infectada)
+
+# Class: :Practicante_Medico (:Practicante_Medico)
+
+EquivalentClasses(:Practicante_Medico ObjectIntersectionOf(:Persona ObjectSomeValuesFrom(:Tiene_Rol :Rol_Medico)))
+SubClassOf(:Practicante_Medico :Persona)
+
+# Class: :Provincia (:Provincia)
+
+
+# Class: :Recien_Nacido (:Recien_Nacido)
+
+SubClassOf(:Recien_Nacido :Nino)
+
+# Class: :Recien_Nacido_Enfermo (:Recien_Nacido_Enfermo)
+
+SubClassOf(:Recien_Nacido_Enfermo :Recien_Nacido)
+
+# Class: :Rol_De_Dentista (:Rol_De_Dentista)
+
+SubClassOf(:Rol_De_Dentista :Rol_Medico)
+
+# Class: :Rol_De_Enfermero (:Rol_De_Enfermero)
+
+SubClassOf(:Rol_De_Enfermero :Rol_Medico)
+
+# Class: :Rol_De_Medico (:Rol_De_Medico)
+
+SubClassOf(:Rol_De_Medico :Rol_Medico)
+
+# Class: :Rol_De_Paciente (:Rol_De_Paciente)
+
+SubClassOf(:Rol_De_Paciente :Rol_Medico)
+
+# Class: :Rol_Medico (:Rol_Medico)
+
+SubClassOf(:Rol_Medico :Rol_Ocupacional)
+
+# Class: :Rol_Ocupacional (:Rol_Ocupacional)
+
+SubClassOf(:Rol_Ocupacional :Rol_Social)
+
+# Class: :Rol_Social (:Rol_Social)
+
+SubClassOf(:Rol_Social :Rol)
+
+# Class: :Sintoma (:Sintoma)
+
+
+# Class: :Unidad_De_Cuidados_Intensivos (:Unidad_De_Cuidados_Intensivos)
+
+SubClassOf(:Unidad_De_Cuidados_Intensivos :Unidad_Medica)
+
+# Class: :Unidad_De_Primer_Nivel (:Unidad_De_Primer_Nivel)
+
+SubClassOf(:Unidad_De_Primer_Nivel :Unidad_Medica)
+
+# Class: :Unidad_De_Segundo_Nivel (:Unidad_De_Segundo_Nivel)
+
+SubClassOf(:Unidad_De_Segundo_Nivel :Unidad_Medica)
+
+# Class: :Unidad_De_Tercer_Nivel (:Unidad_De_Tercer_Nivel)
+
+SubClassOf(:Unidad_De_Tercer_Nivel :Unidad_Medica)
+
+# Class: :Unidad_Medica (:Unidad_Medica)
+
+
+# Class: :Virus (:Virus)
+
+
+
+############################
+#   Named Individuals
+############################
+
+# Individual: :Alcohol (:Alcohol)
+
+ClassAssertion(:Comorbilidad :Alcohol)
+
+# Individual: :Anemia (:Anemia)
+
+ClassAssertion(:Comorbilidad :Anemia)
+
+# Individual: :Asma (:Asma)
+
+ClassAssertion(:Comorbilidad :Asma)
+
+# Individual: :Cadena_1 (:Cadena_1)
+
+ClassAssertion(:Cadena_De_Contagio :Cadena_1)
+ClassAssertion(ObjectExactCardinality(4 :Es_Cadena_De) :Cadena_1)
+
+# Individual: :Cadena_2 (:Cadena_2)
+
+ClassAssertion(:Cadena_De_Contagio :Cadena_2)
+
+# Individual: :Cadena_3 (:Cadena_3)
+
+ClassAssertion(:Cadena_De_Contagio :Cadena_3)
+ClassAssertion(ObjectExactCardinality(4 :Es_Cadena_De) :Cadena_3)
+ObjectPropertyAssertion(:Es_Cadena_De :Cadena_3 :Patient_12)
+ObjectPropertyAssertion(:Tiene_Primer_Caso :Cadena_3 :Patient_1)
+ObjectPropertyAssertion(:Tiene_Ultimo_Caso :Cadena_3 :Patient_12)
+
+# Individual: :Cancer (:Cancer)
+
+ClassAssertion(:Comorbilidad :Cancer)
+
+# Individual: :Cansancio (:Cansancio)
+
+ClassAssertion(:Sintoma :Cansancio)
+
+# Individual: :Centro_Habana (:Centro_Habana)
+
+ClassAssertion(:Distrito :Centro_Habana)
+
+# Individual: :Clientes_Del_Mercado_De_Pescado (:Clientes_Del_Mercado_De_Pescado)
+
+ClassAssertion(:Grupo :Clientes_Del_Mercado_De_Pescado)
+
+# Individual: :Desnutricion (:Desnutricion)
+
+ClassAssertion(:Comorbilidad :Desnutricion)
+
+# Individual: :Diabetes (:Diabetes)
+
+ClassAssertion(:Comorbilidad :Diabetes)
+
+# Individual: :Dolor_De_Cabeza (:Dolor_De_Cabeza)
+
+ClassAssertion(:Secuela :Dolor_De_Cabeza)
+ClassAssertion(:Sintoma :Dolor_De_Cabeza)
+
+# Individual: :Dolor_De_Garganta (:Dolor_De_Garganta)
+
+ClassAssertion(:Sintoma :Dolor_De_Garganta)
+
+# Individual: :Dolor_En_Sitio_De_Inyeccion (:Dolor_En_Sitio_De_Inyeccion)
+
+ClassAssertion(:Reaccion_Adversa :Dolor_En_Sitio_De_Inyeccion)
+
+# Individual: :Enfermedad_Cardiaca (:Enfermedad_Cardiaca)
+
+ClassAssertion(:Comorbilidad :Enfermedad_Cardiaca)
+
+# Individual: :Enfermedad_Pulmonar_Cronica (:Enfermedad_Pulmonar_Cronica)
+
+ClassAssertion(:Comorbilidad :Enfermedad_Pulmonar_Cronica)
+
+# Individual: :Enfermedad_Pulmonar_Obstructiva_Cronica (:Enfermedad_Pulmonar_Obstructiva_Cronica)
+
+ClassAssertion(:Comorbilidad :Enfermedad_Pulmonar_Obstructiva_Cronica)
+
+# Individual: :Enfermedad_Renal (:Enfermedad_Renal)
+
+ClassAssertion(:Comorbilidad :Enfermedad_Renal)
+
+# Individual: :Femenino (:Femenino)
+
+ClassAssertion(:Genero :Femenino)
+
+# Individual: :G1 (:G1)
+
+ClassAssertion(:Grupo :G1)
+
+# Individual: :G10 (:G10)
+
+ClassAssertion(:Grupo :G10)
+
+# Individual: :G2 (:G2)
+
+ClassAssertion(:Grupo :G2)
+
+# Individual: :G3 (:G3)
+
+ClassAssertion(:Grupo :G3)
+
+# Individual: :G4 (:G4)
+
+ClassAssertion(:Grupo :G4)
+
+# Individual: :G5 (:G5)
+
+ClassAssertion(:Grupo :G5)
+
+# Individual: :G6 (:G6)
+
+ClassAssertion(:Grupo :G6)
+
+# Individual: :G7 (:G7)
+
+ClassAssertion(:Grupo :G7)
+
+# Individual: :G8 (:G8)
+
+ClassAssertion(:Grupo :G8)
+
+# Individual: :G9 (:G9)
+
+ClassAssertion(:Grupo :G9)
+
+# Individual: :Grupo_De_Hombres_Fallecidos (:Grupo_De_Hombres_Fallecidos)
+
+ClassAssertion(:Grupo_Natural :Grupo_De_Hombres_Fallecidos)
+
+# Individual: :Grupo_De_Mujeres_Fallecidas (:Grupo_De_Mujeres_Fallecidas)
+
+ClassAssertion(:Grupo_Natural :Grupo_De_Mujeres_Fallecidas)
+
+# Individual: :Grupo_De_Ninos_Fallecidos (:Grupo_De_Ninos_Fallecidos)
+
+ClassAssertion(:Grupo_Natural :Grupo_De_Ninos_Fallecidos)
+
+# Individual: :Grupo_De_Pacientes_En_Casa (:Grupo_De_Pacientes_En_Casa)
+
+ClassAssertion(:Grupo_Natural :Grupo_De_Pacientes_En_Casa)
+
+# Individual: :Grupo_De_Pacientes_En_Cuidado_Regular (:Grupo_De_Pacientes_En_Cuidado_Regular)
+
+ClassAssertion(:Grupo_Natural :Grupo_De_Pacientes_En_Cuidado_Regular)
+
+# Individual: :Grupo_De_Pacientes_Fallecidos (:Grupo_De_Pacientes_Fallecidos)
+
+ClassAssertion(:Grupo_Natural :Grupo_De_Pacientes_Fallecidos)
+
+# Individual: :Grupo_De_Pacientes_Intubados (:Grupo_De_Pacientes_Intubados)
+
+ClassAssertion(:Grupo_Natural :Grupo_De_Pacientes_Intubados)
+
+# Individual: :Hipertension (:Hipertension)
+
+ClassAssertion(:Comorbilidad :Hipertension)
+
+# Individual: :Inmunosuprimido (:Inmunosuprimido)
+
+ClassAssertion(:Comorbilidad :Inmunosuprimido)
+
+# Individual: :Intubado (:Intubado)
+
+ClassAssertion(:Tratamiento :Intubado)
+
+# Individual: :Malaga (:Malaga)
+
+ClassAssertion(:Distrito :Malaga)
+
+# Individual: :Masculino (:Masculino)
+
+ClassAssertion(:Genero :Masculino)
+
+# Individual: :Moderna (:Moderna)
+
+ClassAssertion(:Vacuna :Moderna)
+
+# Individual: :Neumonia (:Neumonia)
+
+ClassAssertion(:Comorbilidad :Neumonia)
+
+# Individual: :Obesidad (:Obesidad)
+
+ClassAssertion(:Comorbilidad :Obesidad)
+
+# Individual: :Pacientes_En_Cuidados_Intensivos (:Pacientes_En_Cuidados_Intensivos)
+
+ClassAssertion(:Grupo_Natural :Pacientes_En_Cuidados_Intensivos)
+
+# Individual: :Participante_De_Partido_De_Futbol (:Participante_De_Partido_De_Futbol)
+
+ClassAssertion(:Grupo :Participante_De_Partido_De_Futbol)
+
+# Individual: :Patient_1 (:Patient_1)
+
+ClassAssertion(:Paciente_Asintomatico :Patient_1)
+ClassAssertion(:Persona_Recuperada :Patient_1)
+ObjectPropertyAssertion(:Infecto_Directamente_A :Patient_1 :Patient_9)
+ObjectPropertyAssertion(:Tiene_Genero :Patient_1 :Masculino)
+DataPropertyAssertion(:Tiene_Fecha_De_Infeccion :Patient_1 "2020-05-08T00:00:00"^^xsd:dateTime)
+
+# Individual: :Patient_10 (:Patient_10)
+
+ClassAssertion(:Paciente_Asintomatico :Patient_10)
+ClassAssertion(:Persona_Recuperada :Patient_10)
+ObjectPropertyAssertion(:Infecto_Directamente_A :Patient_10 :Patient_11)
+
+# Individual: :Patient_11 (:Patient_11)
+
+ClassAssertion(:Paciente_Asintomatico :Patient_11)
+ClassAssertion(:Persona_Recuperada :Patient_11)
+DataPropertyAssertion(:Tiene_Fecha_De_Infeccion :Patient_11 "2020-05-08T00:00:00"^^xsd:dateTime)
+
+# Individual: :Patient_12 (:Patient_12)
+
+ClassAssertion(:Persona_Recuperada :Patient_12)
+ObjectPropertyAssertion(:Fue_Infectado_Directamente_Por :Patient_12 :Patient_11)
+
+# Individual: :Patient_3 (:Patient_3)
+
+ClassAssertion(:Persona_Fallecida :Patient_3)
+ObjectPropertyAssertion(:Tiene_Genero :Patient_3 :Masculino)
+ObjectPropertyAssertion(:Vive_En_Distrito :Patient_3 :Centro_Habana)
+
+# Individual: :Patient_7 (:Patient_7)
+
+ClassAssertion(:Nino :Patient_7)
+
+# Individual: :Patient_9 (:Patient_9)
+
+ClassAssertion(:Paciente_Asintomatico :Patient_9)
+ClassAssertion(:Persona_Recuperada :Patient_9)
+ObjectPropertyAssertion(:Infecto_Directamente_A :Patient_9 :Patient_10)
+
+# Individual: :Pneumonia (:Pneumonia)
+
+ClassAssertion(:Comorbilidad :Pneumonia)
+
+# Individual: :Presion_Arterial_Alta (:Presion_Arterial_Alta)
+
+ClassAssertion(:Comorbilidad :Presion_Arterial_Alta)
+
+# Individual: :Problema_De_Concentracion (:Problema_De_Concentracion)
+
+ClassAssertion(:Secuela :Problema_De_Concentracion)
+
+# Individual: :R1 (:R1)
+
+ClassAssertion(:Reaccion_Adversa :R1)
+
+# Individual: :R10 (:R10)
+
+ClassAssertion(:Reaccion_Adversa :R10)
+
+# Individual: :R2 (:R2)
+
+ClassAssertion(:Reaccion_Adversa :R2)
+
+# Individual: :R3 (:R3)
+
+ClassAssertion(:Reaccion_Adversa :R3)
+
+# Individual: :R4 (:R4)
+
+ClassAssertion(:Reaccion_Adversa :R4)
+
+# Individual: :R5 (:R5)
+
+ClassAssertion(:Reaccion_Adversa :R5)
+
+# Individual: :R6 (:R6)
+
+ClassAssertion(:Reaccion_Adversa :R6)
+
+# Individual: :R7 (:R7)
+
+ClassAssertion(:Reaccion_Adversa :R7)
+
+# Individual: :R8 (:R8)
+
+ClassAssertion(:Reaccion_Adversa :R8)
+
+# Individual: :R9 (:R9)
+
+ClassAssertion(:Reaccion_Adversa :R9)
+
+# Individual: :S1 (:S1)
+
+ClassAssertion(:Sintoma :S1)
+
+# Individual: :S10 (:S10)
+
+ClassAssertion(:Sintoma :S10)
+
+# Individual: :S2 (:S2)
+
+ClassAssertion(:Sintoma :S2)
+
+# Individual: :S3 (:S3)
+
+ClassAssertion(:Sintoma :S3)
+
+# Individual: :S4 (:S4)
+
+ClassAssertion(:Sintoma :S4)
+
+# Individual: :S5 (:S5)
+
+ClassAssertion(:Sintoma :S5)
+
+# Individual: :S6 (:S6)
+
+ClassAssertion(:Sintoma :S6)
+
+# Individual: :S7 (:S7)
+
+ClassAssertion(:Sintoma :S7)
+
+# Individual: :S8 (:S8)
+
+ClassAssertion(:Sintoma :S8)
+
+# Individual: :S9 (:S9)
+
+ClassAssertion(:Sintoma :S9)
+
+# Individual: :Se1 (:Se1)
+
+ClassAssertion(:Secuela :Se1)
+
+# Individual: :Se10 (:Se10)
+
+ClassAssertion(:Secuela :Se10)
+
+# Individual: :Se2 (:Se2)
+
+ClassAssertion(:Secuela :Se2)
+
+# Individual: :Se3 (:Se3)
+
+ClassAssertion(:Secuela :Se3)
+
+# Individual: :Se4 (:Se4)
+
+ClassAssertion(:Secuela :Se4)
+
+# Individual: :Se5 (:Se5)
+
+ClassAssertion(:Secuela :Se5)
+
+# Individual: :Se6 (:Se6)
+
+ClassAssertion(:Secuela :Se6)
+
+# Individual: :Se7 (:Se7)
+
+ClassAssertion(:Secuela :Se7)
+
+# Individual: :Se8 (:Se8)
+
+ClassAssertion(:Secuela :Se8)
+
+# Individual: :Se9 (:Se9)
+
+ClassAssertion(:Secuela :Se9)
+
+# Individual: :Sinovac (:Sinovac)
+
+ClassAssertion(:Vacuna :Sinovac)
+
+# Individual: :Tabaco (:Tabaco)
+
+ClassAssertion(:Comorbilidad :Tabaco)
+
+# Individual: :Tos (:Tos)
+
+ClassAssertion(:Secuela :Tos)
+ClassAssertion(:Sintoma :Tos)
+
+# Individual: :V1 (:V1)
+
+ClassAssertion(:Vacuna :V1)
+
+# Individual: :V10 (:V10)
+
+ClassAssertion(:Vacuna :V10)
+
+# Individual: :V2 (:V2)
+
+ClassAssertion(:Vacuna :V2)
+
+# Individual: :V3 (:V3)
+
+ClassAssertion(:Vacuna :V3)
+
+# Individual: :V4 (:V4)
+
+ClassAssertion(:Vacuna :V4)
+
+# Individual: :V5 (:V5)
+
+ClassAssertion(:Vacuna :V5)
+
+# Individual: :V6 (:V6)
+
+ClassAssertion(:Vacuna :V6)
+
+# Individual: :V7 (:V7)
+
+ClassAssertion(:Vacuna :V7)
+
+# Individual: :V8 (:V8)
+
+ClassAssertion(:Vacuna :V8)
+
+# Individual: :V9 (:V9)
+
+ClassAssertion(:Vacuna :V9)
+
+# Individual: :VIH (:VIH)
+
+ClassAssertion(:Comorbilidad :VIH)
+
+# Individual: <http://www.semanticweb.org/ontologies/2020/4/untitled-ontology-58#Similitud_G7&G8_ReaccionAdversa> (<http://www.semanticweb.org/ontologies/2020/4/untitled-ontology-58#Similitud_G7&G8_ReaccionAdversa>)
+
+ClassAssertion(:Analisis_De_Similitud <http://www.semanticweb.org/ontologies/2020/4/untitled-ontology-58#Similitud_G7&G8_ReaccionAdversa>)
+ObjectPropertyAssertion(:Es_Analisis_De_Similitud_De <http://www.semanticweb.org/ontologies/2020/4/untitled-ontology-58#Similitud_G7&G8_ReaccionAdversa> :G7)
+ObjectPropertyAssertion(:Es_Analisis_De_Similitud_De <http://www.semanticweb.org/ontologies/2020/4/untitled-ontology-58#Similitud_G7&G8_ReaccionAdversa> :G8)
+DataPropertyAssertion(:Tiene_Razon_De_Similitud <http://www.semanticweb.org/ontologies/2020/4/untitled-ontology-58#Similitud_G7&G8_ReaccionAdversa> "0"^^xsd:decimal)
+
+# Individual: <http://www.semanticweb.org/ontologies/2020/4/untitled-ontology-58#Similitud_G7&G8_VacunadoCon> (<http://www.semanticweb.org/ontologies/2020/4/untitled-ontology-58#Similitud_G7&G8_VacunadoCon>)
+
+ClassAssertion(:Analisis_De_Similitud <http://www.semanticweb.org/ontologies/2020/4/untitled-ontology-58#Similitud_G7&G8_VacunadoCon>)
+ObjectPropertyAssertion(:Es_Analisis_De_Similitud_De <http://www.semanticweb.org/ontologies/2020/4/untitled-ontology-58#Similitud_G7&G8_VacunadoCon> :G7)
+ObjectPropertyAssertion(:Es_Analisis_De_Similitud_De <http://www.semanticweb.org/ontologies/2020/4/untitled-ontology-58#Similitud_G7&G8_VacunadoCon> :G8)
+DataPropertyAssertion(:Tiene_Razon_De_Similitud <http://www.semanticweb.org/ontologies/2020/4/untitled-ontology-58#Similitud_G7&G8_VacunadoCon> "1"^^xsd:decimal)
+
+
+DisjointClasses(:Cadena_De_Contagio :Distrito :Enfermedad :Pais :Persona :Provincia :Sintoma :Unidad_Medica :Virus)
+DisjointClasses(:Paciente_Activo :Persona_Fallecida :Persona_Recuperada)
+DifferentIndividuals(:Centro_Habana :Malaga)
+DifferentIndividuals(:Femenino :Masculino)
+DLSafeRule(Annotation(<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean) Annotation(rdfs:comment "") Annotation(rdfs:label "Cadena Multi ciudad") Body(ClassAtom(:Cadena_De_Contagio Variable(:C)) ClassAtom(:Persona Variable(:P2)) DifferentIndividualsAtom(Variable(:M1) Variable(:M2)) ClassAtom(:Persona Variable(:P1)) ObjectPropertyAtom(:Es_Cadena_De Variable(:C) Variable(:P1)) ObjectPropertyAtom(:Vive_En_Distrito Variable(:P2) Variable(:M1)) ObjectPropertyAtom(:Es_Cadena_De Variable(:C) Variable(:P2)) ObjectPropertyAtom(:Vive_En_Distrito Variable(:P1) Variable(:M2)))Head(ClassAtom(:Cadena_De_Contagio_MultiCiudad Variable(:C))))
+DLSafeRule(Annotation(<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean) Annotation(rdfs:comment "") Annotation(rdfs:label "Cadena Internacional") Body(ClassAtom(:Cadena_De_Contagio Variable(:C)) ClassAtom(:Persona Variable(:P2)) DifferentIndividualsAtom(Variable(:M1) Variable(:M2)) ClassAtom(:Persona Variable(:P1)) ObjectPropertyAtom(:Vive_En_Pais Variable(:P1) Variable(:M2)) ObjectPropertyAtom(:Vive_En_Pais Variable(:P2) Variable(:M1)) ObjectPropertyAtom(:Es_Cadena_De Variable(:C) Variable(:P1)) ObjectPropertyAtom(:Es_Cadena_De Variable(:C) Variable(:P2)))Head(ClassAtom(:Cadena_De_Contagio_Internacional Variable(:C))))
+DLSafeRule(Annotation(<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean) Annotation(rdfs:comment "") Annotation(rdfs:label "Es_cadena") Body(ClassAtom(:Cadena_De_Contagio Variable(:C)) ClassAtom(:Persona Variable(:P2)) ClassAtom(:Persona Variable(:P1)) ObjectPropertyAtom(:Infecto_Directamente_A Variable(:P2) Variable(:P1)) ObjectPropertyAtom(:Es_Cadena_De Variable(:C) Variable(:P1)))Head(ObjectPropertyAtom(:Es_Cadena_De Variable(:C) Variable(:P2))))
+DLSafeRule(Annotation(<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean) Annotation(rdfs:comment "") Annotation(rdfs:label "PrimerCaso") Body(ClassAtom(:Cadena_De_Contagio Variable(:C)) ObjectPropertyAtom(:Tiene_Primer_Caso Variable(:C) Variable(:P)) ObjectPropertyAtom(:Es_Cadena_De Variable(:C) Variable(:P)) DataPropertyAtom(:Tiene_Fecha_De_Infeccion Variable(:P) Variable(:F)))Head(DataPropertyAtom(:Tiene_Fecha_De_Inicio Variable(:C) Variable(:F))))
+DLSafeRule(Annotation(<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean) Annotation(rdfs:comment "") Annotation(rdfs:label "Ultimo Caso") Body(ClassAtom(:Cadena_De_Contagio Variable(:C)) ObjectPropertyAtom(:Es_Cadena_De Variable(:C) Variable(:P)) DataPropertyAtom(:Tiene_Fecha_De_Infeccion Variable(:P) Variable(:F)) ObjectPropertyAtom(:Tiene_Ultimo_Caso Variable(:C) Variable(:P)))Head(DataPropertyAtom(:Tiene_Fecha_De_Fin Variable(:C) Variable(:F))))
+DLSafeRule(Annotation(<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean) Annotation(rdfs:comment "") Annotation(rdfs:label "Comorbilidad_Para_Grupo") Body(ClassAtom(:Grupo Variable(:G)) ObjectPropertyAtom(:Es_Grupo_De Variable(:G) Variable(:P)) ObjectPropertyAtom(:Es_Comorbilidad_De Variable(:S) Variable(:P)) ClassAtom(:Comorbilidad Variable(:S)) ClassAtom(:Persona Variable(:P)))Head(ObjectPropertyAtom(:Es_Comorbilidad_De_Grupo Variable(:S) Variable(:G))))
+DLSafeRule(Annotation(<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean) Annotation(rdfs:comment "") Annotation(rdfs:label "Reaccion para grupo") Body(ClassAtom(:Grupo Variable(:G)) ObjectPropertyAtom(:Es_Reaccion_Adversa_De Variable(:S) Variable(:P)) ObjectPropertyAtom(:Es_Grupo_De Variable(:G) Variable(:P)) ClassAtom(:Reaccion_Adversa Variable(:S)) ClassAtom(:Persona Variable(:P)))Head(ObjectPropertyAtom(:Es_Reaccion_Adversa_De_Grupo Variable(:S) Variable(:G))))
+DLSafeRule(Annotation(<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean) Annotation(rdfs:comment "") Annotation(rdfs:label "Secuela para grupo") Body(ClassAtom(:Grupo Variable(:G)) ObjectPropertyAtom(:Es_Grupo_De Variable(:G) Variable(:P)) ObjectPropertyAtom(:Es_Secuela_De Variable(:S) Variable(:P)) ClassAtom(:Secuela Variable(:S)) ClassAtom(:Persona Variable(:P)))Head(ObjectPropertyAtom(:Es_Secuela_De_Grupo Variable(:S) Variable(:G))))
+DLSafeRule(Annotation(<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean) Annotation(rdfs:comment "") Annotation(rdfs:label "Sintoma para grupo") Body(ClassAtom(:Grupo Variable(:G)) ObjectPropertyAtom(:Es_Grupo_De Variable(:G) Variable(:P)) ObjectPropertyAtom(:Es_Sintoma_De Variable(:S) Variable(:P)) ClassAtom(:Sintoma Variable(:S)) ClassAtom(:Persona Variable(:P)))Head(ObjectPropertyAtom(:Es_Sintoma_De_Grupo Variable(:S) Variable(:G))))
+DLSafeRule(Annotation(<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean) Annotation(rdfs:comment "") Annotation(rdfs:label "Vacuna para grupo") Body(ObjectPropertyAtom(:Es_Vacuna_De Variable(:S) Variable(:P)) ClassAtom(:Grupo Variable(:G)) ObjectPropertyAtom(:Es_Grupo_De Variable(:G) Variable(:P)) ClassAtom(:Vacuna Variable(:S)) ClassAtom(:Persona Variable(:P)))Head(ObjectPropertyAtom(:Es_Vacuna_De_Grupo Variable(:S) Variable(:G))))
+)
