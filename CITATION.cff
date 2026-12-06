@@ -1,9 +1,11 @@
-cff-version: 1.1.0
+cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 authors:
-- family-names: Nemury
-given-names: Silega 
-orcid: https://orcid.org/0000-0000-0000-0000
-title:Materiales para artículo sobre Ontología en RCICS
+- family-names: "Silega"
+  given-names: "Nemury"
+  orcid: "https://orcid.org/0000-0000-0000-0000"
+title: "Materiales para artículo sobre Ontología en RCICS"
 version: V1.0.0.1
-date-released: 2026-12-06
+doi: 10.5281/zenodo.1234
+date-released: 2017-12-18
+url: "https://github.com/github-linguist/linguist"
