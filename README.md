@@ -30,7 +30,7 @@ Este repositorio incluye todos los materiales necesarios para reproducir los res
 
 | Archivo  | Descripción
 | ------------- | -------------
-| OntoCovidGroup_V1.0.0.owl  | Este archivo contiene la ontología desarrollada . La ontología puede ser abierta e ditada utilizando la herramienta Protégé.|
+| OntCovidGrupo_V1.0.0.owl  | Este archivo contiene la ontología desarrollada . La ontología puede ser abierta e ditada utilizando la herramienta Protégé.|
 | Covid-Data-  5000 Personas.xlsx	  |Contiene los datos de 5000 pacientes, una muestra de datos reales publicados  en el repositorio publemanete disponible https://www.kaggle.com/datasets/meirnizri/covid19-dataset). |
 
 ## ✉️ Contacto
