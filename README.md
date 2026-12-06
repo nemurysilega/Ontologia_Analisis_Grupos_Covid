@@ -1,1 +1,1 @@
-# Ontolog-a-para-an-lisis-de-grupos-con-Covid
+# Ontología para análisis de grupos con Covid-19
